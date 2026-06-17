@@ -1,0 +1,91 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-50 antialiased transition-colors duration-200;
+  }
+}
+@layer utilities {
+  .glass-card {
+    @apply bg-white/80 dark:bg-slate-800/80 backdrop-blur-md border border-slate-200/50 dark:border-slate-700/50 shadow-sm;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-purple via-brand-teal to-brand-coral;
+  }
+}
+/* Trace Ignite Button */
+.btn-trace-ignite {
+  position: relative;
+  overflow: hidden;
+}
+.btn-trace-ignite::before {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #EF4444;
+  box-shadow: 0 0 6px #EF4444, 0 0 12px #EF444466;
+  top: -2px;
+  left: -2px;
+  opacity: 0;
+  z-index: 1;
+}
+.btn-trace-ignite:hover::before {
+  opacity: 1;
+  animation: trace-circle 2s ease-in-out infinite;
+}
+.btn-trace-ignite:hover {
+  border-color: #EF444488;
+  box-shadow: inset 0 0 20px #EF444411, 0 0 15px #EF444422;
+}
+.btn-trace-ignite-continuous {
+  position: relative;
+  overflow: hidden;
+}
+.btn-trace-ignite-continuous::before {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #EF4444;
+  box-shadow: 0 0 6px #EF4444, 0 0 12px #EF444466;
+  top: -2px;
+  left: -2px;
+  z-index: 1;
+  opacity: 1;
+  animation: trace-circle 2s ease-in-out infinite;
+}
+.btn-trace-ignite-continuous {
+  border-color: #EF444488;
+  box-shadow: inset 0 0 20px #EF444411, 0 0 15px #EF444422;
+}
+@keyframes trace-circle {
+  0%, 100% { top: -2px; left: -2px; }
+  25% { top: -2px; left: calc(100% - 4px); }
+  50% { top: calc(100% - 4px); left: calc(100% - 4px); }
+  75% { top: calc(100% - 4px); left: -2px; }
+}
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-600;
+}

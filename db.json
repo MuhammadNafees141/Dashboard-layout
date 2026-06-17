@@ -1,0 +1,310 @@
+{
+  "kpis": [
+    {
+      "id": "revenue",
+      "title": "Revenue",
+      "value": 28450,
+      "format": "currency",
+      "trend": 12.5,
+      "sparkline": [
+        {
+          "date": "2026-01",
+          "value": 18000
+        },
+        {
+          "date": "2026-02",
+          "value": 22000
+        },
+        {
+          "date": "2026-03",
+          "value": 19500
+        },
+        {
+          "date": "2026-04",
+          "value": 25000
+        },
+        {
+          "date": "2026-05",
+          "value": 23500
+        },
+        {
+          "date": "2026-06",
+          "value": 28450
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "title": "Total Customers",
+      "value": 1240,
+      "format": "number",
+      "trend": 8.3,
+      "sparkline": [
+        {
+          "date": "2026-01",
+          "value": 800
+        },
+        {
+          "date": "2026-02",
+          "value": 900
+        },
+        {
+          "date": "2026-03",
+          "value": 960
+        },
+        {
+          "date": "2026-04",
+          "value": 1050
+        },
+        {
+          "date": "2026-05",
+          "value": 1140
+        },
+        {
+          "date": "2026-06",
+          "value": 1240
+        }
+      ]
+    },
+    {
+      "id": "orders",
+      "title": "Orders",
+      "value": 347,
+      "format": "number",
+      "trend": -2.1,
+      "sparkline": [
+        {
+          "date": "2026-01",
+          "value": 290
+        },
+        {
+          "date": "2026-02",
+          "value": 310
+        },
+        {
+          "date": "2026-03",
+          "value": 280
+        },
+        {
+          "date": "2026-04",
+          "value": 360
+        },
+        {
+          "date": "2026-05",
+          "value": 330
+        },
+        {
+          "date": "2026-06",
+          "value": 347
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Growth Rate",
+      "value": 23.6,
+      "format": "percentage",
+      "trend": 4.2,
+      "sparkline": [
+        {
+          "date": "2026-01",
+          "value": 15
+        },
+        {
+          "date": "2026-02",
+          "value": 18
+        },
+        {
+          "date": "2026-03",
+          "value": 20
+        },
+        {
+          "date": "2026-04",
+          "value": 22
+        },
+        {
+          "date": "2026-05",
+          "value": 21
+        },
+        {
+          "date": "2026-06",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "id": "conversion",
+      "title": "Conversion",
+      "value": 3.2,
+      "format": "percentage",
+      "trend": 0.8,
+      "sparkline": [
+        {
+          "date": "2026-01",
+          "value": 2.5
+        },
+        {
+          "date": "2026-02",
+          "value": 2.8
+        },
+        {
+          "date": "2026-03",
+          "value": 3
+        },
+        {
+          "date": "2026-04",
+          "value": 3.1
+        },
+        {
+          "date": "2026-05",
+          "value": 3
+        },
+        {
+          "date": "2026-06",
+          "value": 3.2
+        }
+      ]
+    }
+  ],
+  "charts": {
+    "revenue": [
+      {
+        "month": "Jan",
+        "thisYear": 18000,
+        "lastYear": 12000
+      },
+      {
+        "month": "Feb",
+        "thisYear": 22000,
+        "lastYear": 15000
+      },
+      {
+        "month": "Mar",
+        "thisYear": 19500,
+        "lastYear": 16000
+      },
+      {
+        "month": "Apr",
+        "thisYear": 25000,
+        "lastYear": 18000
+      },
+      {
+        "month": "May",
+        "thisYear": 23500,
+        "lastYear": 17000
+      },
+      {
+        "month": "Jun",
+        "thisYear": 28450,
+        "lastYear": 21000
+      }
+    ],
+    "sales": [
+      {
+        "quarter": "Q1",
+        "online": 24000,
+        "inStore": 12000,
+        "mobile": 8000
+      },
+      {
+        "quarter": "Q2",
+        "online": 28000,
+        "inStore": 14000,
+        "mobile": 11000
+      },
+      {
+        "quarter": "Q3",
+        "online": 32000,
+        "inStore": 16000,
+        "mobile": 13000
+      },
+      {
+        "quarter": "Q4",
+        "online": 36000,
+        "inStore": 18000,
+        "mobile": 15000
+      }
+    ],
+    "growth": [
+      {
+        "month": "Jan",
+        "new": 120,
+        "returning": 80
+      },
+      {
+        "month": "Feb",
+        "new": 150,
+        "returning": 95
+      },
+      {
+        "month": "Mar",
+        "new": 130,
+        "returning": 110
+      },
+      {
+        "month": "Apr",
+        "new": 170,
+        "returning": 120
+      },
+      {
+        "month": "May",
+        "new": 160,
+        "returning": 135
+      },
+      {
+        "month": "Jun",
+        "new": 190,
+        "returning": 140
+      }
+    ],
+    "categories": [
+      {
+        "name": "Electronics",
+        "value": 35,
+        "color": "#7C3AED"
+      },
+      {
+        "name": "Clothing",
+        "value": 25,
+        "color": "#0D9488"
+      },
+      {
+        "name": "Home",
+        "value": 20,
+        "color": "#F97316"
+      },
+      {
+        "name": "Sports",
+        "value": 12,
+        "color": "#EF4444"
+      },
+      {
+        "name": "Books",
+        "value": 8,
+        "color": "#6366F1"
+      }
+    ]
+  },
+  "customers": [
+    {
+      "name": "muhammad nafees",
+      "email": "muhammadnafees867@gmail.com",
+      "region": "South",
+      "id": "CUS-0002",
+      "revenue": 3125,
+      "orders": 36,
+      "status": "Active",
+      "lastActive": "2026-06-14"
+    },
+    {
+      "name": "Ahmad",
+      "email": "ahmad@gmail.com",
+      "region": "West",
+      "id": "CUS-0004",
+      "revenue": 1415,
+      "orders": 8,
+      "status": "Active",
+      "lastActive": "2026-06-17"
+    }
+  ]
+}

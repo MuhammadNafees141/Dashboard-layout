@@ -1,0 +1,35 @@
+[data-sonner-toaster] {
+  --normal-bg: transparent !important;
+  --normal-border: transparent !important;
+  --normal-text: #fff !important;
+}
+
+[data-sonner-toast] {
+  animation: slideInRight 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+[data-sonner-toast][data-removing] {
+  animation: slideOutRight 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(120%) scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(120%) scale(0.9);
+    opacity: 0;
+  }
+}
